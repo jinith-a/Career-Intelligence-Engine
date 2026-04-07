@@ -1,0 +1,5 @@
+streamlit
+scikit-learn
+joblib
+PyPDF2
+python-docx
